@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Green Padampur - Smart Plantation & Biodiversity Portal</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">🌱 Green Padampur</div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#plants">Plants</a></li>
+        <li><a href="#tracker">Tracker</a></li>
+        <li><a href="#health">Health</a></li>
+        <li><a href="#reminder">Reminder</a></li>
+        <li><a href="#stats">Statistics</a></li>
+    </ul>
+</nav>
+
+<section id="home" class="hero">
+
+    <h1>Green Padampur</h1>
+
+    <p>
+        Smart Plantation & Biodiversity Portal for Sustainable Agriculture
+    </p>
+
+    <a href="#plants" class="btn">Explore Plants</a>
+
+</section>
+
+<section class="about">
+
+    <h2>About the Project</h2>
+
+    <p>
+        Green Padampur is a web-based initiative that promotes plantation,
+        biodiversity conservation and sustainable agriculture in Padampur,
+        Odisha. The portal helps users learn about local plants, track
+        plantation activities, monitor plant health and schedule watering.
+    </p>
+
+</section>
+
+<section id="plants">
+
+    <h2>Local Plant Encyclopedia</h2>
+
+    <div class="plant-container">
+
+        <div class="plant-card">
+            <img src="images/neem.jpg" alt="Neem">
+            <h3>Neem</h3>
+            <p><b>Scientific Name:</b> Azadirachta indica</p>
+            <p>Medicinal tree known for antibacterial and antifungal properties.</p>
+        </div>
+
+        <div class="plant-card">
+            <img src="images/mango.jpg" alt="Mango">
+            <h3>Mango</h3>
+            <p><b>Scientific Name:</b> Mangifera indica</p>
+            <p>Popular fruit tree providing nutrition and economic value.</p>
+        </div>
+
+        <div class="plant-card">
+            <img src="images/peepal.jpg" alt="Peepal">
+            <h3>Peepal</h3>
+            <p><b>Scientific Name:</b> Ficus religiosa</p>
+            <p>Important ecological tree providing oxygen and habitat.</p>
+        </div>
+
+        <div class="plant-card">
+            <img src="images/banyan.jpg" alt="Banyan">
+            <h3>Banyan</h3>
+            <p><b>Scientific Name:</b> Ficus benghalensis</p>
+            <p>National tree of India supporting biodiversity.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="tracker">
+
+    <h2>Plantation Tracker</h2>
+
+    <div class="form-box">
+
+        <input type="text" id="plantName" placeholder="Plant Name">
+
+        <input type="text" id="location" placeholder="Location">
+
+        <input type="date" id="date">
+
+        <button onclick="addPlant()">Add Plantation Record</button>
+
+    </div>
+
+    <table id="plantTable">
+
+        <tr>
+            <th>Plant</th>
+            <th>Location</th>
+            <th>Date</th>
+        </tr>
+
+    </table>
+
+</section>
+
+<section id="health">
+
+    <h2>Plant Health Monitor</h2>
+
+    <div class="form-box">
+
+        <select id="healthStatus">
+            <option>Healthy</option>
+            <option>Needs Attention</option>
+            <option>Critical</option>
+        </select>
+
+        <button onclick="showHealth()">
+            Check Status
+        </button>
+
+        <div id="healthResult"></div>
+
+    </div>
+
+</section>
+
+<section id="reminder">
+
+    <h2>Water Reminder Calculator</h2>
+
+    <div class="form-box">
+
+        <input type="date" id="waterDate">
+
+        <button onclick="calculateReminder()">
+            Calculate
+        </button>
+
+        <h3 id="waterResult"></h3>
+
+    </div>
+
+</section>
+
+<section id="stats">
+
+    <h2>Project Statistics</h2>
+
+    <div class="stats-container">
+
+        <div class="stat-card">
+            <h3 id="totalPlants">0</h3>
+            <p>Plants Registered</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>4</h3>
+            <p>Local Species</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>100%</h3>
+            <p>Eco Friendly</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="padampur">
+
+    <h2>Padampur Biodiversity</h2>
+
+    <p>
+        Padampur, Odisha possesses rich agricultural heritage and biodiversity.
+        Trees such as Neem, Mango, Peepal and Banyan contribute significantly
+        towards ecological balance, soil conservation and environmental
+        sustainability.
+    </p>
+
+</section>
+
+<footer>
+
+    <p>
+        Green Padampur | Smart Plantation & Biodiversity Portal
+    </p>
+
+    <p>
+        Developed as a Class XII Information Technology Project
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
